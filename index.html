@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MFA Secure Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1 style="color: blueviolet;">🔐 MFA Secure Login</h1>
+
+    <!-- Step 1 -->
+    <div id="step1">
+        <h2>Step 1: Something You Know</h2>
+        <input type="password" id="password" placeholder="Enter Password">
+        <button onclick="checkPassword()">Next</button>
+    </div>
+
+    <!-- Step 2 -->
+    <div id="step2" class="hidden">
+        <h2>Step 2: Something You Have</h2>
+        <p>Enter OTP (Hint: 1234)</p>
+        <input type="text" id="otp" placeholder="Enter OTP">
+        <button onclick="checkOTP()">Next</button>
+    </div>
+
+    <!-- Step 3 -->
+    <div id="step3" class="hidden">
+        <h2>Step 3: Something You Are</h2>
+        <p>Simulated Biometric Scan</p>
+        <button onclick="biometricAuth()">Scan Fingerprint</button>
+    </div>
+
+    <!-- Success -->
+    <div id="success" class="hidden">
+        <h2>✅ Access Granted</h2>
+        <p>Welcome! Secure Login Successful.</p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

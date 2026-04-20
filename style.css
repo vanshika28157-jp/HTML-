@@ -1,0 +1,32 @@
+body {
+    font-family: Arial;
+    background-image: url(https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT992HIrK_CwNiSTazseMCDeCC-RHE-2l8tX9LUj3XHTVksCN1p);
+    text-align: center;
+}
+
+.container {
+    background: rgb(255, 255, 255);
+    padding: 30px;
+    margin: 100px auto;
+    width: 300px;
+    border-radius: 10px;
+}
+
+input {
+    padding: 10px;
+    margin: 10px;
+    width: 80%;
+}
+
+button {
+    padding: 10px;
+    background:  #0a6250;
+    color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.hidden {
+    display: none;
+}
